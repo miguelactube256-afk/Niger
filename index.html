@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enxergue a Negritude — Aura 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="space"></canvas>
+  <div class="grain"></div>
+  <div class="cursor-glow"></div>
+  <div class="transition-layer" id="transitionLayer">
+    <div class="rift"></div><div class="rings"></div><div class="portalText">ENXERGUE</div>
+  </div>
+
+  <nav class="nav">
+    <div class="brand">NEGRITUDE / AURA 3D</div>
+    <div class="progress"><span id="progressBar"></span></div>
+  </nav>
+
+  <main id="deck">
+    <section class="scene hero" data-transition="portal" data-label="ABERTURA">
+      <div class="orbital-wrap">
+        <div class="black-orb"><span></span><span></span><span></span></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">experiência imersiva</p>
+        <h1>ENXERGUE<br><em>A NEGRITUDE</em></h1>
+        <p class="lead">Uma apresentação em formato de site cinematográfico sobre identidade, racismo, invisibilidade e resistência.</p>
+      </div>
+      <div class="scroll-hint">role para atravessar</div>
+    </section>
+
+    <section class="scene question" data-transition="iris" data-label="PERGUNTA">
+      <div class="giant-number">01</div>
+      <div class="split-card tilt">
+        <h2>O que significa ser negro em uma sociedade que trata o branco como padrão?</h2>
+        <p>A pergunta central do texto não é só sobre cor. É sobre como a sociedade cria padrões de beleza, inteligência, cultura e pertencimento.</p>
+      </div>
+      <div class="floating-eye"></div>
+    </section>
+
+    <section class="scene relato" data-transition="shatter" data-label="RELATO">
+      <div class="shards">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="content-card wide tilt">
+        <p class="eyebrow">relato da autora</p>
+        <h2>“Não me descobri negra, fui acusada de sê-la.”</h2>
+        <p>O texto mostra que o racismo aparece cedo: na escola, nas piadas, nos olhares e nas expectativas impostas sobre pessoas negras.</p>
+      </div>
+    </section>
+
+    <section class="scene padrao" data-transition="cube" data-label="PADRÃO">
+      <div class="cube-stage">
+        <div class="cube">
+          <div>BELEZA</div><div>PODER</div><div>ESCOLA</div><div>MÍDIA</div><div>CULTURA</div><div>PADRÃO</div>
+        </div>
+      </div>
+      <div class="content-card right tilt">
+        <h2>Quando uma identidade vira “padrão”, as outras são empurradas para a margem.</h2>
+        <p>O texto critica a branquitude como referência universal e mostra como isso afeta a autoestima e as oportunidades.</p>
+      </div>
+    </section>
+
+    <section class="scene racismo" data-transition="dataStorm" data-label="ESTRUTURA">
+      <div class="pipeline">
+        <span>preconceito</span><b></b><span>estereótipo</span><b></b><span>discriminação</span><b></b><span>desigualdade</span>
+      </div>
+      <div class="content-card tilt">
+        <p class="eyebrow">como se mantém</p>
+        <h2>O racismo não é apenas uma ofensa individual. Ele pode virar estrutura.</h2>
+        <p>Ele se repete em hábitos, instituições, expectativas e julgamentos que parecem “normais”, mas produzem exclusão.</p>
+      </div>
+    </section>
+
+    <section class="scene exemplos" data-transition="flip" data-label="EXEMPLOS">
+      <div class="cards3d">
+        <article><h3>música</h3><p>Reduzir pessoas negras a um único tipo de cultura.</p></article>
+        <article><h3>escola</h3><p>Duvidar da capacidade intelectual.</p></article>
+        <article><h3>trabalho</h3><p>Tratar competência como surpresa.</p></article>
+      </div>
+      <h2 class="center-title">Estereótipos diminuem pessoas complexas a imagens prontas.</h2>
+    </section>
+
+    <section class="scene resistencia" data-transition="constellation" data-label="RESISTÊNCIA">
+      <div class="constellation">
+        <span>Angela Davis</span><span>Abdias do Nascimento</span><span>Conceição Evaristo</span><span>Teatro Experimental do Negro</span><span>Panteras Negras</span>
+      </div>
+      <div class="content-card wide tilt">
+        <p class="eyebrow">resistência</p>
+        <h2>Valorizar a negritude também é recuperar história, voz e presença.</h2>
+        <p>O texto aponta movimentos, artistas e intelectuais que enfrentam a invisibilidade e constroem representatividade.</p>
+      </div>
+    </section>
+
+    <section class="scene final" data-transition="eclipse" data-label="FINAL">
+      <div class="eclipse"></div>
+      <h2>Não basta dizer<br><em>“eu não vejo cor.”</em></h2>
+      <p>É preciso enxergar a realidade, reconhecer desigualdades e respeitar a diversidade.</p>
+      <h1>VEJAM CORES.<br>SOMOS DIVERSOS.</h1>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
